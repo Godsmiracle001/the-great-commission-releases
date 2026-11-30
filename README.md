@@ -1,9 +1,9 @@
 # The Great Commission
 
-**AI-powered church presentation and live production software.**
+**AI presentation and livestreaming for churches.**
 *Developed by Godsmiracle Ibitayo.*
 
-The Great Commission puts scripture and lyrics on screen as your service happens. It listens to the preacher and the worship team, and runs your cameras, livestream and recording from the same app.
+The Great Commission listens to your service and puts scripture and lyrics on screen as they happen. It also streams and records the service. One app, no OBS needed.
 
 ## Download
 
@@ -14,13 +14,23 @@ Under **Assets**, choose `TheGreatCommission-Setup-<version>.exe`.
 - **Requires** Windows 10 or 11 (64-bit). A Mac version is planned.
 - **"Windows protected your PC"?** The installer is not yet digitally signed. Click **More info**, then **Run anyway**.
 
-## What it does
+## AI that follows the service
 
-- **Scripture, automatically:** the preacher says "turn to John 3:16" and the verse is on screen, online or offline.
-- **Lyrics that follow the singers,** with a song library, imports and setlists.
-- **Projector and stage displays,** with themes, timers and messages for the stage.
-- **A built-in studio:** cameras, phone cameras, scenes, and streaming to YouTube, Facebook and more at the same time, plus recording. No OBS needed.
-- **A phone remote,** CCLI usage reports and crash recovery.
+- **AI scripture.** The preacher says "turn with me to Romans 8 verse 28", or simply quotes a verse, and it's on screen within about a second.
+- **AI lyrics.** Slides follow the worship team as they sing, even when they jump to the chorus or start a song that's not on the setlist.
+- **Works offline.** Free speech recognition runs on your computer. Connect Deepgram for extra accuracy when online.
+- **You stay in control.** Choose *Ask first*, and nothing goes on screen until you press Enter. Or let it run *Automatic*. Manual control always wins.
+
+## Livestream and record, built in
+
+- **Stream to YouTube, Facebook and other platforms at the same time**, with scripture and lyrics on the picture as lower thirds or full screen.
+- **Cameras, capture cards and phone cameras** over Wi-Fi (nothing to install on the phone), with scenes, transitions and an audio mixer.
+- **Record** every service to your computer, using your graphics card's hardware encoder when it has one.
+- **What the projector shows is what the stream shows.**
+
+## Also included
+
+Projector and stage displays, themes, a phone remote, song library and setlists, CCLI usage reports, crash recovery, automatic updates, and the King James Version.
 
 ## Privacy
 
