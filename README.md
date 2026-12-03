@@ -18,7 +18,7 @@ Under **Assets**, choose `TheGreatCommission-Setup-<version>.exe`.
 
 - **AI scripture.** The preacher says "turn with me to Romans 8 verse 28", or simply quotes a verse, and it's on screen within about a second.
 - **AI lyrics.** Slides follow the worship team as they sing, even when they jump to the chorus or start a song that's not on the setlist.
-- **Works offline.** Free speech recognition runs on your computer. Connect Deepgram for extra accuracy when online.
+- **Works offline, nothing to set up.** Speech recognition is built in and runs on your computer: turn on Auto-follow and it listens, with no download and no internet needed.
 - **You stay in control.** Choose *Ask first*, and nothing goes on screen until you press Enter. Or let it run *Automatic*. Manual control always wins.
 
 ## Livestream and record, built in
